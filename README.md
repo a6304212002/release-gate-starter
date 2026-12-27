@@ -20,7 +20,7 @@ This repository contains **only** the MIT starter. Paid kits are separate commer
 | Go/No-Go Markdown sign-off | No | No | Yes |
 | GitHub Actions workflow | No | Yes | Yes |
 | Cutover playbooks | Checklist + rollback template | Four playbooks | Eight playbooks |
-| Failing production release drills | No | No | Thirteen drills |
+| Failing production release drills | No | No | Pro drill suite |
 | Kit version | 1.0.0 | 1.0.0 | 1.0.0 |
 
 ## What this starter includes
