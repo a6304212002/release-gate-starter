@@ -79,3 +79,13 @@ Paid kits and APIs:
 ## Support
 
 Contact the seller through the Gumroad product page or your Gumroad receipt.
+
+## Related Field Guides & Companion Kits
+
+- [OpenAPI breaking-change CI gate: field guide](https://github.com/a6304212002/dev-incident-tools/blob/main/guides/05-openapi-breaking-change-ci-gate.md)
+- [All field guides](https://github.com/a6304212002/dev-incident-tools/tree/main/guides)
+- Companion MIT starters:
+  - [Git Recovery Starter](https://github.com/a6304212002/git-recovery-starter)
+  - [Database Incident Starter](https://github.com/a6304212002/db-incident-starter)
+  - [Incident Command Starter](https://github.com/a6304212002/incident-command-starter)
+  - [Container Incident Starter](https://github.com/a6304212002/container-incident-starter)
